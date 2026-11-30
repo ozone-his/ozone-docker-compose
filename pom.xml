@@ -20,7 +20,7 @@
 
   <properties>
     <project.build.sourceEncoding>UTF-8</project.build.sourceEncoding>
-    <ozoneDemoDataVersion>1.3.0</ozoneDemoDataVersion>
+    <ozoneDemoDataVersion>1.4.0-SNAPSHOT</ozoneDemoDataVersion>
     <true>true</true>
   </properties>
 
