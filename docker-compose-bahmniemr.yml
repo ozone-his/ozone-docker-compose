@@ -97,6 +97,8 @@ services:
       traefik.http.routers.bahmni-openmrs.rule: "Host(`${BAHMNI_EMR_HOSTNAME}`) && PathPrefix(`/openmrs`)"
       traefik.http.routers.bahmni-openmrs.entrypoints: "websecure"
       traefik.http.services.bahmni-openmrs.loadbalancer.server.port: 8080
+      restic-compose-backup.volumes: true
+      restic-compose-backup.volumes.include: "bahmni-patient-images,bahmni-document-images"
     networks:
       ozone:
       web:
