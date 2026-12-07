@@ -10,7 +10,7 @@ services:
     environment: 
       - SITE=${SITE}
       - PASSWORD=${SENAITE_ADMIN_PASSWORD}
-      - RELSTORAGE_ADAPTER_OPTIONS=type postgresql,dsn dbname='${SENAITE_DB_NAME}' user='${SENAITE_DB_USER}' password='${SENAITE_DB_PASSWORD}' host='${SENAITE_DB_HOST}'
+      - RELSTORAGE_ADAPTER_OPTIONS=type postgresql,dsn dbname='${SENAITE_DB_NAME}' user='${SENAITE_DB_USER}' password='${SENAITE_DB_PASSWORD}' host='${SENAITE_DB_HOST}', driver psycopg2
       - RELSTORAGE_KEEP_HISTORY=false
       - RELSTORAGE_BLOB_DIR=/home/senaite/senaitelims/blobstorage
       - ADMIN_USER=${SENAITE_ADMIN_USER}
